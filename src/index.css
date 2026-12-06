@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+    --font-body: "DM Sans", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --font-urdu: "Noto Nastaliq Urdu", "DM Sans", sans-serif;
+    --sahulat-canvas: #f3f4f6;
+    --sahulat-surface: #ffffff;
+    --sahulat-primary: #374151;
+    --sahulat-primary-hover: #1f2937;
+    --sahulat-accent: #6b7280;
+    --sahulat-accent-soft: #e5e7eb;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--sahulat-canvas);
+    color: #111827;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-urdu {
+    font-family: var(--font-urdu);
+    line-height: 2.05;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
